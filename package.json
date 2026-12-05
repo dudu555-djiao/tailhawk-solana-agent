@@ -1,0 +1,33 @@
+{
+  "name": "tailhawk-solana-agent",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "TAILHAWK — Autonomous Solana Long-Tail Intelligence, Rug-Risk Auditing & Cross-Asset Regime Research Agent powered by CoinGecko API",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --port 4173",
+    "typecheck": "tsc --noEmit",
+    "agent": "tsx src/cli/agent.ts",
+    "mcp": "tsx src/mcp/server.ts",
+    "smoke": "tsx scripts/smoke-test.ts"
+  },
+  "dependencies": {
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.9",
+    "@types/node": "^22.13.4",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.7.0",
+    "tailwindcss": "^4.0.9",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.1"
+  }
+}
